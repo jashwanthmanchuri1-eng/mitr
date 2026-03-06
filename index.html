@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KadalMitr – Ocean Friend | Technology for 9 Lakh Fishermen</title>
+    <meta
+      name="description"
+      content="KadalMitr is a digital platform improving fishing income, safety at sea, and seafood export traceability for 9 lakh fishermen of Tamil Nadu."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <svg class="nav-logo-icon" viewBox="0 0 32 32" fill="none">
+            <circle
+              cx="16"
+              cy="16"
+              r="14"
+              stroke="#1FB6A6"
+              stroke-width="2.5"
+            />
+            <path
+              d="M8 18c2-3 4-5 8-5s6 2 8 5"
+              stroke="#1FB6A6"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M6 22c3-4 6-6 10-6s7 2 10 6"
+              stroke="#1FB6A6"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              opacity=".5"
+            />
+          </svg>
+          <span>KadalMitr</span>
+        </a>
+        <div class="nav-links">
+          <a href="#products">Products</a>
+          <a href="#traceability">Traceability</a>
+          <a href="#safety">Safety</a>
+          <a href="#impact">Impact</a>
+          <a href="#demo" class="nav-cta">Try Demo</a>
+        </div>
+        <button
+          class="nav-hamburger"
+          id="nav-hamburger"
+          aria-label="Toggle menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- SECTION 1: CINEMATIC HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img
+          src="./assets/images/hero-harbor.png"
+          alt="Tamil Nadu fishing harbor at sunrise"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-waves">
+        <svg
+          class="wave wave-1"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,30 1440,60 L1440,120 L0,120Z"
+            fill="rgba(10,37,64,0.3)"
+          />
+        </svg>
+        <svg
+          class="wave wave-2"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,80 C240,20 480,100 720,60 C960,20 1200,100 1440,40 L1440,120 L0,120Z"
+            fill="rgba(10,37,64,0.5)"
+          />
+        </svg>
+        <svg
+          class="wave wave-3"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,40 C180,100 360,20 540,60 C720,100 900,20 1080,60 C1260,100 1380,40 1440,80 L1440,120 L0,120Z"
+            fill="#0A2540"
+          />
+        </svg>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge animate-in">🌊 Ocean Friend</div>
+        <h1 class="hero-title animate-in">
+          Technology for the<br /><span class="gradient-text"
+            >9 Lakh Fishermen</span
+          ><br />of Tamil Nadu
+        </h1>
+        <p class="hero-sub animate-in">
+          A single digital platform improving safety, income and seafood
+          traceability.
+        </p>
+        <div class="hero-buttons animate-in">
+          <a href="#products" class="btn btn-primary">Explore Platform</a>
+          <a href="#demo" class="btn btn-glass"
+            ><svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <polygon points="5 3 19 12 5 21" />
+            </svg>
+            Watch Demo</a
+          >
+        </div>
+        <div class="hero-stats animate-in">
+          <div class="hero-stat">
+            <strong>9L+</strong><span>Fishermen</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <strong>1,076km</strong><span>Coastline</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <strong>₹60K Cr</strong><span>Export Market</span>
+          </div>
+        </div>
+      </div>
+      <!-- Floating boats -->
+      <div class="floating-boat boat-1">⛵</div>
+      <div class="floating-boat boat-2">🚣</div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,0 L0,40 C360,100 720,0 1080,60 C1260,80 1380,20 1440,40 L1440,0Z"
+          fill="#0A2540"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 2: STORY OF A FISHERMAN -->
+    <section class="story-section" id="story">
+      <div class="section-header animate-in">
+        <span class="section-label">The Reality</span>
+        <h2>The Story of a Fisherman</h2>
+        <p>Every day, millions face challenges that technology can solve.</p>
+      </div>
+      <div class="story-scroll-container">
+        <div class="story-track" id="story-track">
+          <div class="story-card">
+            <div class="story-card-img">
+              <img
+                src="./assets/images/story-empty-ocean.png"
+                alt="Fisherman searching empty ocean"
+                loading="lazy"
+              />
+            </div>
+            <div class="story-card-content">
+              <div class="story-card-icon">🎯</div>
+              <p class="story-card-stat">₹25,000</p>
+              <p class="story-card-caption">
+                Fishermen waste ₹25,000 every year searching for fish zones.
+              </p>
+            </div>
+          </div>
+          <div class="story-card">
+            <div class="story-card-img">
+              <img
+                src="./assets/images/story-damaged-license.png"
+                alt="Damaged fishing license"
+                loading="lazy"
+              />
+            </div>
+            <div class="story-card-content">
+              <div class="story-card-icon">📄</div>
+              <p class="story-card-stat">Lost Documents</p>
+              <p class="story-card-caption">
+                Important documents are destroyed by seawater.
+              </p>
+            </div>
+          </div>
+          <div class="story-card">
+            <div class="story-card-img">
+              <img
+                src="./assets/images/story-rejected-export.png"
+                alt="Rejected seafood shipments"
+                loading="lazy"
+              />
+            </div>
+            <div class="story-card-content">
+              <div class="story-card-icon">🚫</div>
+              <p class="story-card-stat">20% Rejected</p>
+              <p class="story-card-caption">
+                20% of seafood shipments rejected due to missing traceability.
+              </p>
+            </div>
+          </div>
+          <div class="story-card">
+            <div class="story-card-img">
+              <img
+                src="./assets/images/story-rough-waves.png"
+                alt="Fishing boat in rough waves"
+                loading="lazy"
+              />
+            </div>
+            <div class="story-card-content">
+              <div class="story-card-icon">⚠️</div>
+              <p class="story-card-stat">400 Lives Lost</p>
+              <p class="story-card-caption">
+                400 fishermen lose their lives every year due to slow rescue
+                response.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="story-scroll-hint">
+          <span>Scroll to explore</span>
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider wave-divider-dark">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,100 C240,30 480,80 720,50 C960,20 1200,80 1440,30 L1440,0 L0,0Z"
+          fill="#060f1d"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 3: INTRODUCING KADALMITR -->
+    <section class="products-section" id="products">
+      <div class="section-header animate-in">
+        <span class="section-label">Our Platform</span>
+        <h2>
+          One Platform.<br /><span class="gradient-text"
+            >Four Life-Changing Solutions.</span
+          >
+        </h2>
+      </div>
+      <div class="products-grid">
+        <div class="product-card animate-in" data-product="weather">
+          <div class="product-card-glow"></div>
+          <div class="product-card-img">
+            <img
+              src="./assets/images/product-weather.png"
+              alt="KadalWeather fish zone prediction"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-card-content">
+            <div class="product-icon">🛰️</div>
+            <h3>KadalWeather</h3>
+            <p>Satellite fish zone prediction and weather alerts.</p>
+            <div class="product-tag">AI-Powered</div>
+          </div>
+        </div>
+        <div class="product-card animate-in" data-product="docs">
+          <div class="product-card-glow"></div>
+          <div class="product-card-img">
+            <img
+              src="./assets/images/product-docs.png"
+              alt="KadalDocs digital wallet"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-card-content">
+            <div class="product-icon">📱</div>
+            <h3>KadalDocs</h3>
+            <p>Digital wallet for fishing licenses and permits.</p>
+            <div class="product-tag">Verified</div>
+          </div>
+        </div>
+        <div class="product-card animate-in" data-product="trace">
+          <div class="product-card-glow"></div>
+          <div class="product-card-img">
+            <img
+              src="./assets/images/product-trace.png"
+              alt="KadalTrace seafood traceability"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-card-content">
+            <div class="product-icon">🔗</div>
+            <h3>KadalTrace</h3>
+            <p>Seafood traceability system for export compliance.</p>
+            <div class="product-tag">Blockchain</div>
+          </div>
+        </div>
+        <div class="product-card animate-in" data-product="safe">
+          <div class="product-card-glow"></div>
+          <div class="product-card-img">
+            <img
+              src="./assets/images/product-sos.png"
+              alt="KadalSafe emergency SOS"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-card-content">
+            <div class="product-icon">🆘</div>
+            <h3>KadalSafe</h3>
+            <p>Emergency SOS safety system.</p>
+            <div class="product-tag">Life-Saving</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,0 L0,60 C360,0 720,100 1080,40 C1260,10 1380,70 1440,40 L1440,0Z"
+          fill="#0b1a2e"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 4: TRANSFORMATION -->
+    <section class="transform-section" id="transformation">
+      <div class="section-header animate-in">
+        <span class="section-label">The Transformation</span>
+        <h2>
+          From Uncertainty to<br /><span class="gradient-text"
+            >Intelligent Fishing</span
+          >
+        </h2>
+      </div>
+      <div class="transform-visual animate-in">
+        <div class="transform-split">
+          <div class="transform-side transform-before">
+            <div class="transform-label">Before KadalMitr</div>
+            <img
+              src="./assets/images/story-empty-ocean.png"
+              alt="Traditional fishing without technology"
+              loading="lazy"
+            />
+            <ul class="transform-list">
+              <li>❌ No fish zone data</li>
+              <li>❌ Paper documents</li>
+              <li>❌ No safety system</li>
+            </ul>
+          </div>
+          <div class="transform-divider-line">
+            <div class="transform-arrow">→</div>
+          </div>
+          <div class="transform-side transform-after">
+            <div class="transform-label transform-label-new">
+              With KadalMitr
+            </div>
+            <img
+              src="./assets/images/transformation-scene.png"
+              alt="Fisherman using KadalMitr app"
+              loading="lazy"
+            />
+            <ul class="transform-list">
+              <li>✅ AI fish zone maps</li>
+              <li>✅ Digital wallet</li>
+              <li>✅ SOS emergency</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FISHERMAN MOBILE APP DEMO -->
+    <section class="app-demo-section" id="app-demo">
+      <div class="section-header animate-in">
+        <span class="section-label">Mobile Experience</span>
+        <h2>
+          Designed for Fishermen.<br /><span class="gradient-text"
+            >Tamil-First UI.</span
+          >
+        </h2>
+      </div>
+      <div class="app-demo-container animate-in">
+        <div class="phone-mockup">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen" id="phone-screen">
+              <!-- Screen 1: Weather Map -->
+              <div class="phone-app-screen active" data-screen="weather">
+                <div class="app-header">
+                  <span class="app-header-title">🛰️ Fish Zone Map</span>
+                  <span class="app-header-status">● Live</span>
+                </div>
+                <div class="app-map">
+                  <div
+                    class="map-zone map-zone-safe"
+                    style="top: 20%; left: 15%; width: 35%; height: 30%"
+                  >
+                    <span>🐟 High Density</span>
+                  </div>
+                  <div
+                    class="map-zone map-zone-warning"
+                    style="top: 55%; left: 50%; width: 30%; height: 25%"
+                  >
+                    <span>⚠️ Storm Alert</span>
+                  </div>
+                  <div
+                    class="map-zone map-zone-safe"
+                    style="top: 10%; left: 60%; width: 25%; height: 20%"
+                  >
+                    <span>🐟 Medium</span>
+                  </div>
+                  <div class="map-boat">⛵ You</div>
+                  <div class="map-grid"></div>
+                </div>
+                <div class="app-bottom-bar">
+                  <span>Updated 5 min ago</span>
+                  <button class="app-refresh-btn">↻ Refresh</button>
+                </div>
+              </div>
+              <!-- Screen 2: Documents -->
+              <div class="phone-app-screen" data-screen="docs">
+                <div class="app-header">
+                  <span class="app-header-title">📄 My Documents</span>
+                  <span class="app-header-status">✓ Verified</span>
+                </div>
+                <div class="app-docs-list">
+                  <div class="doc-item">
+                    <div class="doc-icon">🪪</div>
+                    <div class="doc-info">
+                      <strong>Fishing License</strong>
+                      <span>TN-MF-2024-09876</span>
+                      <span class="doc-validity">Valid until Dec 2025</span>
+                    </div>
+                    <div class="doc-qr">▣</div>
+                  </div>
+                  <div class="doc-item">
+                    <div class="doc-icon">🚤</div>
+                    <div class="doc-info">
+                      <strong>Boat Registration</strong>
+                      <span>IND-TN-CHN-4521</span>
+                      <span class="doc-validity">Valid until Mar 2026</span>
+                    </div>
+                    <div class="doc-qr">▣</div>
+                  </div>
+                  <div class="doc-item">
+                    <div class="doc-icon">🎫</div>
+                    <div class="doc-info">
+                      <strong>Fishing Permit</strong>
+                      <span>Zone A-3, Deep Sea</span>
+                      <span class="doc-validity">Season 2024-25</span>
+                    </div>
+                    <div class="doc-qr">▣</div>
+                  </div>
+                </div>
+              </div>
+              <!-- Screen 3: SOS -->
+              <div class="phone-app-screen" data-screen="sos">
+                <div class="app-header app-header-sos">
+                  <span class="app-header-title">🆘 Emergency SOS</span>
+                  <span class="app-header-status sos-ready">● Ready</span>
+                </div>
+                <div class="app-sos">
+                  <button class="sos-button" id="sos-demo-btn">
+                    <span class="sos-ring sos-ring-1"></span>
+                    <span class="sos-ring sos-ring-2"></span>
+                    <span class="sos-ring sos-ring-3"></span>
+                    <span class="sos-text">SOS</span>
+                  </button>
+                  <p class="sos-instruction">Press and hold for emergency</p>
+                  <div class="sos-info">
+                    <div class="sos-info-item">
+                      📍 GPS: 13.0827°N, 80.2707°E
+                    </div>
+                    <div class="sos-info-item">📶 Signal: Strong</div>
+                    <div class="sos-info-item">🚤 Boat: IND-TN-CHN-4521</div>
+                  </div>
+                </div>
+              </div>
+              <!-- Screen 4: Catch Log -->
+              <div class="phone-app-screen" data-screen="catch">
+                <div class="app-header">
+                  <span class="app-header-title">🐟 Catch Log</span>
+                  <span class="app-header-status">Today</span>
+                </div>
+                <div class="app-catch">
+                  <div class="catch-entry">
+                    <div class="catch-species">
+                      <span class="catch-emoji">🐟</span>
+                      <div>
+                        <strong>Seer Fish</strong
+                        ><span class="catch-tamil">வஞ்சிரம்</span>
+                      </div>
+                    </div>
+                    <div class="catch-amount">45 kg</div>
+                  </div>
+                  <div class="catch-entry">
+                    <div class="catch-species">
+                      <span class="catch-emoji">🦐</span>
+                      <div>
+                        <strong>Tiger Prawn</strong
+                        ><span class="catch-tamil">இறால்</span>
+                      </div>
+                    </div>
+                    <div class="catch-amount">12 kg</div>
+                  </div>
+                  <div class="catch-entry">
+                    <div class="catch-species">
+                      <span class="catch-emoji">🦑</span>
+                      <div>
+                        <strong>Squid</strong
+                        ><span class="catch-tamil">கணவாய்</span>
+                      </div>
+                    </div>
+                    <div class="catch-amount">8 kg</div>
+                  </div>
+                  <div class="catch-qr-section">
+                    <div class="catch-qr-code">▣ QR</div>
+                    <span>Trace Code: KM-2024-TN-78542</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="app-tab active" data-target="weather">
+            🛰️ Weather
+          </button>
+          <button class="app-tab" data-target="docs">📄 Documents</button>
+          <button class="app-tab" data-target="sos">🆘 SOS</button>
+          <button class="app-tab" data-target="catch">🐟 Catch Log</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider wave-divider-dark">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,100 C240,30 480,80 720,50 C960,20 1200,80 1440,30 L1440,0 L0,0Z"
+          fill="#060f1d"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 6: EXPORT DASHBOARD -->
+    <section class="dashboard-section" id="traceability">
+      <div class="section-header animate-in">
+        <span class="section-label">For Exporters</span>
+        <h2>
+          Export Traceability<br /><span class="gradient-text">Dashboard</span>
+        </h2>
+        <p>Modern SaaS platform for seafood exporters to manage compliance.</p>
+      </div>
+      <div class="dashboard-visual animate-in">
+        <div class="dashboard-frame">
+          <div class="dashboard-toolbar">
+            <div class="toolbar-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="toolbar-url">app.kadalmitr.in/dashboard</span>
+          </div>
+          <img
+            src="./assets/images/dashboard-export.png"
+            alt="KadalMitr Export Dashboard"
+            loading="lazy"
+          />
+          <div class="dashboard-overlay-features">
+            <div class="dash-feature">📦 Shipment Tracking</div>
+            <div class="dash-feature">🔍 Catch Verification</div>
+            <div class="dash-feature">🌡️ Cold Chain Monitor</div>
+            <div class="dash-feature">📋 Compliance Reports</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: TRACEABILITY JOURNEY -->
+    <section class="journey-section" id="journey">
+      <div class="section-header animate-in">
+        <span class="section-label">Full Traceability</span>
+        <h2>
+          From Ocean to Plate —<br /><span class="gradient-text"
+            >Fully Traceable Seafood</span
+          >
+        </h2>
+      </div>
+      <div class="journey-timeline animate-in">
+        <div class="journey-line"></div>
+        <div class="journey-step">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-icon">🐟</div>
+            <h4>Fish Caught</h4>
+            <p>In the ocean by verified fisherman</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-icon">📱</div>
+            <h4>QR Tag Generated</h4>
+            <p>Digital trace code created instantly</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-icon">🚛</div>
+            <h4>Cold Chain Transport</h4>
+            <p>Temperature monitored in real-time</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-icon">✅</div>
+            <h4>Export Verified</h4>
+            <p>Compliance confirmed at port</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-icon">🛒</div>
+            <h4>Customer Scans QR</h4>
+            <p>Full journey visible at supermarket</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,0 L0,40 C360,100 720,0 1080,60 C1260,90 1380,30 1440,60 L1440,0Z"
+          fill="#0b1a2e"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 8: SAFETY SYSTEM -->
+    <section class="safety-section" id="safety">
+      <div class="section-header animate-in">
+        <span class="section-label">KadalSafe</span>
+        <h2>
+          Emergency Safety<br /><span class="coral-text">Simulation</span>
+        </h2>
+      </div>
+      <div class="safety-demo animate-in">
+        <div class="safety-scene">
+          <img
+            src="./assets/images/safety-emergency.png"
+            alt="Emergency at sea"
+            loading="lazy"
+          />
+          <div class="safety-overlay" id="safety-overlay">
+            <div class="safety-alert" id="safety-alert">
+              <div class="safety-alert-header">🚨 EMERGENCY ALERT</div>
+              <div class="safety-alert-body">
+                <div class="safety-step" data-step="1">
+                  <span class="safety-check">⏳</span>
+                  <span>SOS triggered automatically</span>
+                </div>
+                <div class="safety-step" data-step="2">
+                  <span class="safety-check">⏳</span>
+                  <span>Coast guard alert sent</span>
+                </div>
+                <div class="safety-step" data-step="3">
+                  <span class="safety-check">⏳</span>
+                  <span>Family notification sent</span>
+                </div>
+              </div>
+              <button class="btn btn-coral" id="safety-trigger-btn">
+                ▶ Run Simulation
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: MARKET OPPORTUNITY -->
+    <section class="market-section" id="market">
+      <div class="section-header animate-in">
+        <span class="section-label">Market Opportunity</span>
+        <h2>
+          A Massive<br /><span class="gradient-text">Untouched Market</span>
+        </h2>
+      </div>
+      <div class="market-stats">
+        <div class="market-stat animate-in">
+          <div class="market-icon">🎣</div>
+          <div class="counter" data-target="900000">0</div>
+          <p>Fishermen</p>
+        </div>
+        <div class="market-stat animate-in">
+          <div class="market-icon">🏖️</div>
+          <div class="counter" data-target="1076">0</div>
+          <p>km Coastline</p>
+        </div>
+        <div class="market-stat animate-in">
+          <div class="market-icon">💰</div>
+          <div class="counter-prefix">₹</div>
+          <div class="counter" data-target="60000">0</div>
+          <p>Crore Export Market</p>
+        </div>
+        <div class="market-stat animate-in">
+          <div class="market-icon">🏭</div>
+          <div class="counter" data-target="1200">0</div>
+          <p>Seafood Exporters</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider wave-divider-dark">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,100 C240,30 480,80 720,50 C960,20 1200,80 1440,30 L1440,0 L0,0Z"
+          fill="#060f1d"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 10: IMPACT STORY -->
+    <section class="impact-section" id="impact">
+      <div class="impact-bg">
+        <img
+          src="./assets/images/impact-harbor.png"
+          alt="Fishermen returning home"
+          loading="lazy"
+        />
+        <div class="impact-overlay"></div>
+      </div>
+      <div class="impact-content animate-in">
+        <span class="section-label">Our Impact</span>
+        <h2>Transforming Lives,<br />One Trip at a Time</h2>
+        <div class="impact-metrics">
+          <div class="impact-metric">
+            <div class="impact-value">₹25,000</div>
+            <p>Increase in fisherman income</p>
+          </div>
+          <div class="impact-metric">
+            <div class="impact-value">400</div>
+            <p>Lives saved annually</p>
+          </div>
+          <div class="impact-metric">
+            <div class="impact-value">20%</div>
+            <p>Reduction in export rejection</p>
+          </div>
+          <div class="impact-metric">
+            <div class="impact-value">9 Lakh</div>
+            <p>Families impacted</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11: INTERACTIVE DEMO -->
+    <section class="demo-section" id="demo">
+      <div class="section-header animate-in">
+        <span class="section-label">Try It Out</span>
+        <h2>Simulate a<br /><span class="gradient-text">Fishing Trip</span></h2>
+      </div>
+      <div class="demo-container animate-in">
+        <div class="demo-phone">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <!-- Demo steps -->
+              <div class="demo-step active" id="demo-step-0">
+                <div class="demo-step-content">
+                  <div class="demo-big-icon">🚀</div>
+                  <h3>Ready to Fish?</h3>
+                  <p>Experience KadalMitr in action.</p>
+                  <button class="btn btn-primary demo-next-btn" data-next="1">
+                    Start Trip →
+                  </button>
+                </div>
+              </div>
+              <div class="demo-step" id="demo-step-1">
+                <div class="app-header">
+                  <span class="app-header-title">🛰️ Fish Zone Map</span>
+                  <span class="app-header-status">● Live</span>
+                </div>
+                <div class="app-map">
+                  <div
+                    class="map-zone map-zone-safe"
+                    style="top: 20%; left: 20%; width: 30%; height: 25%"
+                  >
+                    <span>🐟 Zone A</span>
+                  </div>
+                  <div
+                    class="map-zone map-zone-safe"
+                    style="top: 50%; left: 55%; width: 25%; height: 20%"
+                  >
+                    <span>🐟 Zone B</span>
+                  </div>
+                  <div class="map-boat demo-boat-animate">⛵ You</div>
+                </div>
+                <button
+                  class="btn btn-primary demo-next-btn"
+                  data-next="2"
+                  style="margin: 12px auto; display: block"
+                >
+                  Navigate to Zone A →
+                </button>
+              </div>
+              <div class="demo-step" id="demo-step-2">
+                <div class="app-header">
+                  <span class="app-header-title">🐟 Record Catch</span>
+                </div>
+                <div class="app-catch demo-catch-animate">
+                  <div class="catch-entry">
+                    <div class="catch-species">
+                      <span class="catch-emoji">🐟</span>
+                      <div><strong>Seer Fish</strong></div>
+                    </div>
+                    <div class="catch-amount">45 kg</div>
+                  </div>
+                  <div class="catch-entry">
+                    <div class="catch-species">
+                      <span class="catch-emoji">🦐</span>
+                      <div><strong>Prawns</strong></div>
+                    </div>
+                    <div class="catch-amount">18 kg</div>
+                  </div>
+                </div>
+                <button
+                  class="btn btn-primary demo-next-btn"
+                  data-next="3"
+                  style="margin: 12px auto; display: block"
+                >
+                  Generate QR Trace →
+                </button>
+              </div>
+              <div class="demo-step" id="demo-step-3">
+                <div class="app-header">
+                  <span class="app-header-title">✅ QR Trace Generated</span>
+                </div>
+                <div class="demo-qr-result">
+                  <div class="demo-qr-box">
+                    <div class="demo-qr-visual">▣</div>
+                    <span>KM-2024-TN-78542</span>
+                  </div>
+                  <div class="demo-qr-details">
+                    <p>🐟 Seer Fish — 45kg</p>
+                    <p>🦐 Prawns — 18kg</p>
+                    <p>📍 Zone A, Bay of Bengal</p>
+                    <p>👤 Murugan, Rameswaram</p>
+                  </div>
+                </div>
+                <button
+                  class="btn btn-primary demo-next-btn"
+                  data-next="4"
+                  style="margin: 12px auto; display: block"
+                >
+                  Test SOS →
+                </button>
+              </div>
+              <div class="demo-step" id="demo-step-4">
+                <div class="app-header app-header-sos">
+                  <span class="app-header-title">🆘 SOS Demo</span>
+                </div>
+                <div class="app-sos">
+                  <div class="sos-button sos-demo-active">
+                    <span class="sos-ring sos-ring-1"></span>
+                    <span class="sos-ring sos-ring-2"></span>
+                    <span class="sos-text" style="font-size: 24px">SOS</span>
+                  </div>
+                  <div class="sos-demo-alerts">
+                    <div class="sos-demo-alert">✅ Coast Guard Notified</div>
+                    <div class="sos-demo-alert">✅ GPS Location Shared</div>
+                    <div class="sos-demo-alert">✅ Family Alerted</div>
+                  </div>
+                </div>
+                <button
+                  class="btn btn-glass demo-next-btn"
+                  data-next="0"
+                  style="margin: 12px auto; display: block"
+                >
+                  ↺ Restart Demo
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="demo-progress">
+          <div class="demo-progress-dot active" data-step="0"></div>
+          <div class="demo-progress-dot" data-step="1"></div>
+          <div class="demo-progress-dot" data-step="2"></div>
+          <div class="demo-progress-dot" data-step="3"></div>
+          <div class="demo-progress-dot" data-step="4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE DIVIDER -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path
+          d="M0,0 L0,60 C360,0 720,100 1080,40 C1260,10 1380,70 1440,40 L1440,0Z"
+          fill="#0b1a2e"
+        />
+      </svg>
+    </div>
+
+    <!-- SECTION 12: CALL TO ACTION -->
+    <section class="cta-section" id="cta">
+      <div class="cta-bg">
+        <img
+          src="./assets/images/cta-sunset.png"
+          alt="Sunset over ocean"
+          loading="lazy"
+        />
+        <div class="cta-overlay"></div>
+      </div>
+      <div class="cta-content animate-in">
+        <h2>
+          Transforming the<br /><span class="gradient-text"
+            >Future of Fishing</span
+          >
+        </h2>
+        <p>Join us in building technology that empowers millions.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-primary btn-lg">Request Pilot Program</a>
+          <a href="#" class="btn btn-glass btn-lg">Partner With Us</a>
+          <a href="#" class="btn btn-coral btn-lg">Join the Mission</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-wave">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+          <path
+            d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,15 1440,30 L1440,60 L0,60Z"
+            fill="#040c18"
+          />
+        </svg>
+      </div>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <svg class="footer-logo-icon" viewBox="0 0 32 32" fill="none">
+            <circle
+              cx="16"
+              cy="16"
+              r="14"
+              stroke="#1FB6A6"
+              stroke-width="2.5"
+            />
+            <path
+              d="M8 18c2-3 4-5 8-5s6 2 8 5"
+              stroke="#1FB6A6"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <div>
+            <h3>KadalMitr</h3>
+            <p>Ocean Friend</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <a href="#">KadalWeather</a>
+            <a href="#">KadalDocs</a>
+            <a href="#">KadalTrace</a>
+            <a href="#">KadalSafe</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press Kit</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="mailto:team@kadalmitr.in">team@kadalmitr.in</a>
+            <a href="https://www.kadalmitr.in">www.kadalmitr.in</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2024 KadalMitr. Technology for the Fishermen of Tamil Nadu.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
